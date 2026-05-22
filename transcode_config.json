@@ -1,0 +1,41 @@
+{
+    "default": {},
+    "GoPro": {},
+    "Samsung": {},
+    "Sony": {},
+    "Sony (h264 - 1920x1080 @ 60fps)": {},
+    "Samsung (hevc - 3840x2160 @ 60fps)": {},
+    "Samsung (hevc - 3840x2160 @ 30fps)": {},
+    "GoPro HERO12Black (hevc - 2704x1520 @ 240fps - SDR)": {},
+    "GoPro HERO12Black (av1 - 2704x1520 @ 240fps - SDR)": {},
+    "Samsung GalaxyS25Ultra (hevc - 3840x2160 @ 30fps - HLG) [SlowMo]": {
+        "label": "S25 Ultra 4k 120 HDR Slow Mo"
+    },
+    "Samsung GalaxyS25Ultra (hevc - 1920x1080 @ 30fps - HDR)": {},
+    "Samsung GalaxyS25Ultra (hevc - 1920x1080 @ 30fps - HLG)": {},
+    "Samsung GalaxyS25Ultra (hevc - 1920x1080 @ 30fps - SDR)": {},
+    "Samsung GalaxyS25Ultra (hevc - 3840x2160 @ 30fps - SDR)": {},
+    "Samsung GalaxyS25Ultra (hevc - 3840x2160 @ 120fps - HLG)": {},
+    "Sony Sony-ILCE-6000 (h264 - 1920x1080 @ 60fps - SDR)": {},
+    "GoPro HERO9Black (hevc - 2704x1520 @ 60fps - SDR)": {
+        "label": "GoPro9 2.7K 60"
+    },
+    "Samsung GalaxyS25Ultra (hevc - 1280x720 @ 30fps - SDR)": {
+        "label": "Samsung GalaxyS25Ultra 720p"
+    },
+    "Samsung GalaxyS25Ultra (hevc - 1920x1080 @ 30fps - SDR) [SlowMo]": {
+        "label": "S25 Ultra FHD 240 SDR Slow Mo"
+    },
+    "Samsung GalaxyS25Ultra (hevc - 3840x2160 @ 30fps - HLG)": {},
+    "Samsung GalaxyS25Ultra (hevc - 3840x2160 @ 30fps - SDR) [SlowMo]": {
+        "label": "S25 Ultra 4K 120 SDR Slow Mo"
+    },
+    "Samsung GalaxyS23+ (hevc - 1920x1080 @ 30fps - SDR) [SlowMo]": {
+        "label": "S23+ FHD 240 SDR Slow Mo"
+    },
+    "Samsung GalaxyS23+ (hevc - 3840x2160 @ 60fps - HDR10)": {},
+    "Samsung GalaxyS23+ (hevc - 3840x2160 @ 60fps - SDR)": {},
+    "Samsung GalaxyS23+ (hevc - 1280x720 @ 30fps - HDR10)": {},
+    "Samsung GalaxyS23+ (hevc - 7680x4320 @ 30fps - SDR)": {},
+    "GoPro HERO12Black (hevc - 3840x2160 @ 120fps - SDR)": {}
+}

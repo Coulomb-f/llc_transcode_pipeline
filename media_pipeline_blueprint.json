@@ -1,0 +1,49 @@
+{
+  "media_pipeline_blueprint": {
+    "root_directory": "/mnt/mediaserver/Print/Video/2026/04-April/11_final/",
+    "naming_convention": {
+      "standard_pattern": "{date}__{time}--({source_id}_{status})_{device}.{extension}",
+      "components": {
+        "date": "YYYY-MM-DD",
+        "time": "HH-MM-SS",
+        "source_id": "Original camera filename or unique identifier (e.g., GX017055, C0010)",
+        "status": "Optional state (e.g., rcvrd, mssng, dmde, untrRecvr, fixed-s1-dyn)",
+        "device": "Manufacturer and model string",
+        "extension": "File format (primarily .mp4, .MP4)"
+      }
+    },
+    "hierarchy_levels": {
+      "level_1_root": "Contains standalone clips and session-based directories.",
+      "level_2_session_folders": "Named using the standard pattern. Groups multiple versions, proxies, and recoveries of a single recording event.",
+      "level_3_assets": "Individual media files within session folders, often including variants like 'Final', 'vip-1', or codec-specific exports."
+    },
+    "device_profiles": {
+      "GoPro_HERO12Black": {
+        "prefix_logic": {
+          "GX": "High-resolution / HEVC original or recovery",
+          "GL": "Low-resolution / Proxy original"
+        },
+        "suffix_logic": {
+          "rcvrd / rcvr": "Recovered from corrupted state",
+          "Re-Created": "Reconstructed from fragments",
+          "Final": "Master edit or processed output",
+          "vip-[n]": "Variant or 'Video-In-Picture' iteration",
+          "60fps_av1": "Encoded delivery format (AV1)",
+          "frag": "Fragmented or partial recovery"
+        }
+      },
+      "Sony-ILCE-6000": {
+        "naming_logic": "Uses 'C' prefix followed by 4-digit index (e.g., C0010).",
+        "status_notes": ["dmde", "untrRecvr", "fixed-s1-dyn"]
+      },
+      "Samsung_GalaxyS25Ultra": {
+        "naming_logic": "Standard Android timestamp format: YYYYMMDD_HHMMSS."
+      }
+    },
+    "pipeline_logic_hints": {
+      "grouping_strategy": "Files with matching {date} and {time} components should be treated as part of the same 'Take'.",
+      "proxy_mapping": "Within a session folder, 'GL' files should be mapped as proxies to their corresponding 'GX' masters.",
+      "recovery_priority": "If multiple 'rcvrd' or 'Final' versions exist, the highest lexicographical suffix (e.g., 'vip-3' over 'vip-1') usually denotes the latest iteration."
+    }
+  }
+}

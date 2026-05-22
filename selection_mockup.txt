@@ -1,0 +1,151 @@
+GoPro files:
+
+ profile_loremIpsum.mp4
+
+  []cq38
+
+  []cq31
+
+  []fps 30
+
+  []fps 60
+
+  []default
+
+ anotherProfileGroup.mp4
+
+  []cq38
+
+  []cq31
+
+  []fps 30
+
+  []fps 60
+
+  []default
+
+ yet_another_identified_profile.mp4
+
+  []cq38
+
+  []cq31
+
+  []fps 30
+
+  []fps 60
+
+  []default
+
+Sony files: 
+
+ profile_loremIpsum.mp4
+
+  []cq38
+
+  []cq31
+
+  []fps 30
+
+  []fps 60
+
+  []default
+
+ anotherProfileGroup.mp4
+
+  []cq38
+
+  []cq31
+
+  []fps 30
+
+  []fps 60
+
+  []default
+
+ yet_another_identified_profile.mp4
+
+  []cq38
+
+  []cq31
+
+  []fps 30
+
+  []fps 60
+
+  []default
+
+S25Ultra files:
+
+ profile_loremIpsum.mp4
+
+  []cq38
+
+  []cq31
+
+  []fps 30
+
+  []fps 60
+
+  []default
+
+ anotherProfileGroup.mp4
+
+  []cq38
+
+  []cq31
+
+  []fps 30
+
+  []fps 60
+
+  []default
+
+ yet_another_identified_profile.mp4
+
+  []cq38
+
+  []cq31
+
+  []fps 30
+
+  []fps 60
+
+  []default
+
+S23+ files:
+
+ profile_loremIpsum.mp4
+
+  []cq38
+
+  []cq31
+
+  []fps 30
+
+  []fps 60
+
+  []default
+
+ anotherProfileGroup.mp4
+
+  []cq38
+
+  []cq31
+
+  []fps 30
+
+  []fps 60
+
+  []default
+
+ yet_another_identified_profile.mp4
+
+  []cq38
+
+  []cq31
+
+  []fps 30
+
+  []fps 60
+
+  []default

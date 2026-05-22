@@ -1,0 +1,51 @@
+{
+  "system_name": "Video Archival and Editing System",
+  "version": "1.0",
+  "description": "Organizational structure for video raw footage and edited derivatives.",
+  "root_context": "/Video/",
+  "conventions": {
+    "filename_pattern": {
+      "regex": "^(?P<date>\\d{4}-\\d{2}-\\d{2})__(?P<time>\\d{2}-\\d{2}-\\d{2})--\\((?P<source_id>[^)]+)\\)_(?P<device>[^_.]+)(?P<suffix>.*)\\.(?P<ext>\\w+)$",
+      "description": "Standard naming convention for files in this archive."
+    },
+    "date_format": "YYYY-MM-DD",
+    "time_format": "HH-MM-SS"
+  },
+  "directory_types": [
+    {
+      "type": "Originals Archive",
+      "pattern": "_*_Originals_Archive/",
+      "purpose": "Permanent storage for raw camera footage.",
+      "content_mapping": {
+        "GoPro": "_GoPro_Originals_Archive/",
+        "Sony": "_Sony_Originals_Archive/"
+      }
+    },
+    {
+      "type": "Daily Intake",
+      "pattern": "[0-9][0-9]/",
+      "purpose": "Raw footage organized by day of the month, typically from mobile devices."
+    },
+    {
+      "type": "Editing Workspace",
+      "pattern": "*_editing/",
+      "purpose": "Active work directory containing proxies, transcoded clips, and exports.",
+      "derivative_suffixes": {
+        "av1_transcode": "_30fps_av1",
+        "proxy_vip": "_vip-[0-9]+",
+        "quality_transcode": "_CQ[0-9]+_AV1",
+        "joined_clip": "_joined"
+      }
+    }
+  ],
+  "metadata_files": {
+    "clip_notes": "*.clips.txt",
+    "logs": "*.log"
+  },
+  "device_mapping": {
+    "HERO12Black": "GoPro Hero 12 Black",
+    "Sony-ILCE-6000": "Sony A6000",
+    "GalaxyS25Ultra": "Samsung Galaxy S25 Ultra",
+    "GalaxyS23+": "Samsung Galaxy S23+"
+  }
+}

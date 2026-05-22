@@ -1,0 +1,1 @@
+/home/phil/.local/bin/gopro_hyper_archive.sh
